@@ -3,7 +3,7 @@
 
 package:
   name: r-ggseqlogo
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 28a5d9b728a2155c0869200ed426e4b2cb7b768d98d801fce46b6360c9eb2d08
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
